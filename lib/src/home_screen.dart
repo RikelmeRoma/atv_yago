@@ -1,5 +1,12 @@
 import 'package:flutter/material.dart';
 
+class Categoria {
+  final String nome;
+  final String imagem;
+
+  Categoria({required this.nome, required this.imagem});
+}
+
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 
@@ -8,6 +15,16 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
+  final List<Categoria> categorias = [
+    Categoria(nome: 'Java', imagem: ('assets/java.png')),
+    Categoria(nome: 'Macaco Dev', imagem: ('assets/macacoti.png')),
+    Categoria(nome: 'Java', imagem: ('assets/java.png')),
+    Categoria(nome: 'Java', imagem: ('assets/java.png')),
+    Categoria(nome: 'Java', imagem: ('assets/java.png')),
+    Categoria(nome: 'Java', imagem: ('assets/java.png')),
+    Categoria(nome: 'Java', imagem: ('assets/java.png')),
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -23,7 +40,16 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ],
       ),
-      body: Placeholder(),
+      body: ListView.builder(
+        itemCount: categorias.length,
+        itemBuilder: (context, index) {
+          final categoria = categorias[index];
+          return ListTile(
+            leading: Image.asset(categoria.imagem, width: 40, height: 40),
+            title: Text(categoria.nome),
+          );
+        },
+      ),
     );
   }
 }
