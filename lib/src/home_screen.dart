@@ -16,13 +16,13 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   final List<Categoria> categorias = [
-    Categoria(nome: 'Java', imagem: ('assets/java.png')),
-    Categoria(nome: 'Macaco Dev', imagem: ('assets/macacoti.png')),
-    Categoria(nome: 'Java', imagem: ('assets/java.png')),
-    Categoria(nome: 'Java', imagem: ('assets/java.png')),
-    Categoria(nome: 'Java', imagem: ('assets/java.png')),
-    Categoria(nome: 'Java', imagem: ('assets/java.png')),
-    Categoria(nome: 'Java', imagem: ('assets/java.png')),
+    Categoria(nome: 'oldtimer', imagem: ('assets/oldtimer.jpg')),
+    Categoria(nome: 'car', imagem: ('assets/car.jpg')),
+    Categoria(nome: 'oldtimer', imagem: ('assets/oldtimer.jpg')),
+    Categoria(nome: 'oldtimer', imagem: ('assets/oldtimer.jpg')),
+    Categoria(nome: 'car', imagem: ('assets/car.jpg')),
+    Categoria(nome: 'car', imagem: ('assets/car.jpg')),
+    Categoria(nome: 'oldtimer', imagem: ('assets/oldtimer.jpg')),
   ];
 
   @override
